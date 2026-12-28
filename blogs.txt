@@ -1,0 +1,12 @@
+# name | website | feed URL
+Breno Brito|https://brenorb.com/|https://brenorb.com/feed.xml
+Bruno Garcia|https://brunoerg.xyz/|https://brunoerg.xyz/feed.xml
+Carlos Santos|https://www.carlossantos.sh/|https://www.carlossantos.sh/index.xml
+Daniel D. Souza|https://blog.dlsouza.lol/|https://blog.dlsouza.lol/feed.xml
+Erick Cestari|https://erickcestari.dev/|https://erickcestari.dev/blog/feed.xml
+João Noctus|https://blog.jaonoctus.dev/|https://blog.jaonoctus.dev/feed.xml
+Johnny Santos|https://johnnyasantos.com/|https://johnnyasantos.com/feed.xml
+Jose Storopoli|https://storopoli.com/|https://storopoli.com/atom.xml
+Luis Schwab|https://luisschwab.net/|https://luisschwab.net/rss.xml
+Vinicius Cestari|https://viniciuscestari.dev/|https://viniciuscestari.dev/rss.xml
+Indianboy|https://indianboy.sh/|https://indianboy.sh/rss.xml
