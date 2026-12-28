@@ -4,6 +4,7 @@ Bruno Garcia|https://brunoerg.xyz/|https://brunoerg.xyz/feed.xml
 Carlos Santos|https://www.carlossantos.sh/|https://www.carlossantos.sh/index.xml
 Daniel D. Souza|https://blog.dlsouza.lol/|https://blog.dlsouza.lol/feed.xml
 Erick Cestari|https://erickcestari.dev/|https://erickcestari.dev/blog/feed.xml
+Isaque Franklin|https://www.harlock.xyz/|https://www.harlock.xyz/rss.xml
 João Noctus|https://blog.jaonoctus.dev/|https://blog.jaonoctus.dev/feed.xml
 Johnny Santos|https://johnnyasantos.com/|https://johnnyasantos.com/feed.xml
 Jose Storopoli|https://storopoli.com/|https://storopoli.com/atom.xml
